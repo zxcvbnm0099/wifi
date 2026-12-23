@@ -27,4 +27,22 @@
 
 ---
 
+### بناء تطبيق أندرويد (APK)
+
+هذا تطبيق ويب تقدمي (PWA).我不 posso generar archivos binarios compilados directamente, ولكن يمكن بناء ملف APK لأندرويد محلياً باستخدام كاباسيتور:
+
+1. ثبّت Node.js و Android Studio.
+2. ثبّت كاباسيتور:
+   `npm install -g @capacitor/core @capacitor/cli`
+   `npx cap init "WIFI 3D" com.worm.wifi3d --web-dir=.`
+3. أضف منصة أندرويد:
+   `npx cap add android`
+4. انسخ ملفات الويب:
+   `npx cap copy`
+5. افتح المشروع في Android Studio:
+   `npx cap open android`
+6. من Android Studio، أنشئ APK عبر Build → Build Bundle(s) / APK(s).
+
+يمكن أيضًا تثبيت الموقع مباشرة من المتصفح عبر "إضافة إلى الشاشة الرئيسية" على أندرويد وآي أو إس.
+
 بإشراف VANTA — مكرس لـ WORM.

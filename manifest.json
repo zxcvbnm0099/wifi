@@ -1,0 +1,10 @@
+{
+  "name": "WIFI 3D",
+  "short_name": "WIFI 3D",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#38bdf8",
+  "icons": []
+}
